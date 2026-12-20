@@ -58,6 +58,8 @@ v2.1 起，诊断之前还要先确认**叙事框架**：这是谁的故事—�
 
 ## 推荐使用方式
 
+如果不想先在本地配置 `SKILL.md` 与 `references/` 目录，可以直接[在浏览器中打开叙事转译并粘贴文本或上传文档试跑](https://socialistic.ai/zh/skill/narrative-to-screen-reader-7d6913?utm_source=github&utm_medium=readme&utm_campaign=20261213-film-tv-writer-skills&utm_content=hyperlink)（按原协议执行框架确认、快速诊断与 CHECKPOINT 暂停）。
+
 标准入口：
 
 ```text
